@@ -1,4 +1,3 @@
-/* ===== Base / Theme ===== */
 * { 
   box-sizing: border-box; 
 }
@@ -24,7 +23,6 @@ html, body {
   line-height: 1.5;
 }
 
-/* ===== Auth ===== */
 .auth { 
   min-height: 100vh; 
   display: grid; 
