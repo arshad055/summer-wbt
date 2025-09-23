@@ -1,3 +1,8 @@
+<?php
+$lowStock = 4;
+$activeProducts = 128;
+$ordersToPrepare = 7;
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -14,10 +19,10 @@
         <img class="logo" src="assets/logo.svg" alt="Logo">
         <span class="name">Supershop • Employee</span>
       </div>
-      <a href="index.html" aria-current="page">Dashboard</a>
-      <a href="products.html">Products</a>
-      <a href="orders.html">Orders</a>
-      <a href="settings.html">Settings</a>
+      <a href="index.php" aria-current="page">Dashboard</a>
+      <a href="products.php">Products</a>
+      <a href="orders.php">Orders</a>
+      <a href="settings.php">Settings</a>
       <div class="nav-right">
         <span class="breadcrumbs">Dashboard</span>
         <span class="avatar" title="You"></span>
@@ -33,15 +38,15 @@
       <section class="grid-3">
         <div class="card kpi">
           <div class="label">Low Stock Items</div>
-          <div class="value">4</div>
+          <div class="value"><?php echo $lowStock; ?></div>
         </div>
         <div class="card kpi">
           <div class="label">Active Products</div>
-          <div class="value">128</div>
+          <div class="value"><?php echo $activeProducts; ?></div>
         </div>
         <div class="card kpi">
           <div class="label">Orders to Prepare</div>
-          <div class="value">7</div>
+          <div class="value"><?php echo $ordersToPrepare; ?></div>
         </div>
       </section>
 
@@ -50,9 +55,9 @@
       <section class="card">
         <h2 class="section-title">Quick Links</h2>
         <div class="quick-links">
-          <a class="btn" href="products.html">Go to Products</a>
-          <a class="btn ghost" href="orders.html">Go to Orders</a>
-          <a class="btn ghost" href="settings.html">Profile & Settings</a>
+          <a class="btn" href="products.php">Go to Products</a>
+          <a class="btn ghost" href="orders.php">Go to Orders</a>
+          <a class="btn ghost" href="settings.php">Profile & Settings</a>
         </div>
       </section>
     </div>
